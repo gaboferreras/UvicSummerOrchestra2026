@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UVic Summer Orchestra</title>
+<meta name="description" content="A non-audition orchestra created by UVic music students, playing through the summer with musicians from across Victoria, BC. Concert photos, programme, players and video from the 2026 season.">
+<meta property="og:title" content="UVic Summer Orchestra">
+<meta property="og:description" content="A non-audition orchestra created by UVic music students, playing through the summer with musicians from across Victoria, BC. Concert photos, programme, players and video from the 2026 season.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<style>
+/* Marigold from the concert poster, violet from the sanctuary chairs, the apse arch as the frame */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1030);--ink:light-dark(#21123a,#fff3e0);--soft:light-dark(#54466b,#cfc0de);--line:light-dark(#21123a33,#fff3e040);--peach:light-dark(#fff0de,#2a1a47);--link:light-dark(#4a2bb0,#ffc04d);--sun:light-dark(#ffb938,#f5a927);--dark:#21123a;--violet:light-dark(#43279f,#371f86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(48px,7vw,96px)}
+h1,h2{font-stretch:125%;font-weight:850;line-height:1.03;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,50px)}
+h3{font-size:20px;line-height:1.25;font-weight:750;margin:0}
+p{margin:0 0 1em;max-width:64ch;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--link);text-underline-offset:3px}
+figure{margin:0}figcaption{font-size:14px;line-height:1.45;color:var(--soft);padding-top:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:99px;border:2px solid var(--dark);background:var(--dark);color:#fff;font:700 16px/1.2 Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:var(--dark)}
+.btn:hover{background:#43279f;border-color:#43279f;color:#fff}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.sun :focus-visible{outline-color:var(--dark)}.violet :focus-visible{outline-color:#ffb938}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.sun{background:var(--sun);color:var(--dark)}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:12px}
+nav a{color:var(--dark);font-weight:650;font-size:16px;text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;padding-top:8px}
+.hero h1{font-size:clamp(34px,5.4vw,64px);text-transform:uppercase;font-weight:900}
+.hero .t{padding-bottom:clamp(32px,6vw,84px)}
+.hero p{font-size:clamp(17px,1.7vw,21px);line-height:1.45;margin:22px 0 26px;max-width:34em}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.arch{width:100%;max-width:580px;margin-inline:auto;border-radius:50vw 50vw 0 0;overflow:hidden}
+.arch img{width:100%}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero h1{font-size:clamp(34px,10.7vw,60px)}.hero .t{padding-bottom:28px}nav{gap:0 8px;justify-content:space-between}nav a{font-size:15px}}
+</style>
+<header class="sun" id="top">
+  <div class="in">
+    <nav aria-label="Main"><a href="#about">About</a><a href="#season">Season</a><a href="#concert">Concert</a><a href="#conductor">Conductor</a><a href="#contact">Contact</a></nav>
+    <div class="hero">
+      <div class="t">
+        <h1>UVic Summer Orchestra</h1>
+        <p>A non-audition orchestra created by UVic music students, playing through the summer with musicians from across Victoria.</p>
+        <div class="row"><a class="btn" href="https://www.youtube.com/watch?v=2pQzB2os1ag">Watch the 2026 concert</a><a class="btn o" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="arch"><img src="img/arch.jpg" width="1100" height="1347" alt="The orchestra playing beneath the tall organ pipes and painted arch of St. Andrew's Presbyterian Church"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px clamp(28px,5vw,80px)}
+.about .two{padding-bottom:clamp(36px,5vw,64px)}
+.fam{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:clamp(32px,4vw,52px)}
+.fam div{border-top:3px solid var(--link);padding-top:14px}
+.fam dl{margin:0;font-size:16px;line-height:1.5}.fam dt{color:var(--soft);font-size:15px;margin-top:14px}.fam dd{margin:0;font-weight:600}
+.players{padding-top:clamp(40px,5vw,68px)}
+.wide img,.lead img{width:100%;max-width:1800px;margin-inline:auto}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.fam{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band about" id="about" style="padding-bottom:0">
+  <div class="in two">
+    <h2>Half students, half community, no auditions</h2>
+    <div>
+      <p>In 2026 a group of UVic music students started a summer orchestra of their own, so they could stay active and keep building their orchestral skills over the break.</p>
+      <p>The doors were open to anyone who wanted to play. About half of the members were UVic students. The other half came from the wider community, and many of them also play with the Greater Victoria Youth Orchestra (GVYO) and the Civic Orchestra.</p>
+    </div>
+  </div>
+  <figure class="wide"><img src="img/group.jpg" width="2200" height="1033" alt="The members of the orchestra smiling on stage with their instruments, conductor standing at right"><figcaption class="in">The orchestra at St. Andrew's Presbyterian Church on concert day, 2026.</figcaption></figure>
+  <div class="in band players">
+    <h2>The 2026 players</h2>
+    <div class="fam">
+      <div><h3>Strings</h3><dl><dt>Violin I</dt><dd>Theo Latta</dd><dd>Mira Scullen</dd><dd>Moss King</dd><dt>Violin II</dt><dd>Jasper Cabiso Schweitzer</dd><dd>Amita Modi Shandro</dd><dd>Christine Lee</dd><dd>Maggie Dyck</dd><dt>Viola</dt><dd>Sophia Hillstrom</dd><dd>Amanda Flores</dd><dt>Cello</dt><dd>Jocelyn Geidt</dd><dd>Joan McGorman</dd><dt>Double bass</dt><dd>Greta King</dd></dl></div>
+      <div><h3>Woodwinds</h3><dl><dt>Flute and piccolo</dt><dd>Ainsley Mercer</dd><dd>Matt Cowlrick, soloist</dd><dt>Oboe and English horn</dt><dd>Patrick Conley</dd><dd>Marie Slade</dd><dt>Clarinet</dt><dd>Sarah Carey</dd><dd>Edith Eaton</dd><dt>Bassoon</dt><dd>Eilish Mcaree</dd><dd>Spencer Leong Cowie</dd></dl></div>
+      <div><h3>Brass</h3><dl><dt>Horn</dt><dd>Sabrina Weir</dd><dt>Trumpet</dt><dd>Sydney Kozak</dd><dd>Elly Slade</dd><dt>Trombone</dt><dd>Cairo Haq</dd><dd>Dan Kirk</dd><dt>Tuba</dt><dd>Sasha Wright</dd></dl></div>
+      <div><h3>Piano and more</h3><dl><dt>Piano</dt><dd>Christine Lee</dd><dt>Conductor</dt><dd>Gabriel Ferreras</dd><dt>Librarian</dt><dd>Jasper Cabiso Schweitzer</dd></dl></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.violet{background:var(--violet);color:#fff}
+.cal{margin-top:clamp(32px,4vw,52px);display:grid;gap:18px}
+.cal>div{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6px 28px;align-items:center}
+.cal b{display:block;font-size:19px;line-height:1.3}.cal span{font-size:16px;color:#e2d8ff}
+.track{height:34px;position:relative;background:linear-gradient(#ffffff40,#ffffff40) 0 50%/100% 2px no-repeat}
+.track i{position:absolute;top:0;bottom:0;border-radius:6px;background:#ffb938}
+.track i.dot{width:34px;border-radius:50%;margin-left:-17px;background:#fff;box-shadow:inset 0 0 0 8px #ffb938}
+.months{height:24px;position:relative;font-size:14px;color:#e2d8ff}.months span{position:absolute;font-size:14px}
+@media(max-width:600px){.cal>div{grid-template-columns:minmax(0,1fr)}.cal .m0{display:none}}
+</style>
+<section class="violet band" id="season">
+  <div class="in">
+    <div class="two">
+      <h2>One summer, three rounds of rehearsals</h2>
+      <div>
+        <p>We met on Wednesday evenings and Saturdays, two and a half hours at a time. The first rehearsals were in UVic classrooms.</p>
+        <p style="margin:0">In mid-May, St. Andrew's Presbyterian Church offered us its space rent-free. We thanked them with a concert, and its donations supported the church's Music Outreach Program.</p>
+      </div>
+    </div>
+    <div class="cal">
+      <div><span class="m0"></span><div class="months" aria-hidden="true"><span style="left:0">May</span><span style="left:23%">June</span><span style="left:45.2%">July</span><span style="left:68.1%">Aug</span><span style="left:91.1%">Sept</span></div></div>
+      <div><p style="margin:0"><b>First cycle</b><span>May 2 to June 10</span></p><div class="track"><i style="left:.7%;width:29.6%"></i></div></div>
+      <div><p style="margin:0"><b>Second cycle</b><span>June 27 to July 15</span></p><div class="track"><i style="left:42.2%;width:14.1%"></i></div></div>
+      <div><p style="margin:0"><b>Third cycle</b><span>August 12 to September 5</span></p><div class="track"><i style="left:76.3%;width:18.5%"></i></div></div>
+      <div><p style="margin:0"><b>Concert</b><span>Sunday, September 6</span></p><div class="track"><i class="dot" style="left:95.2%"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.watch{display:block;position:relative;color:#fff;text-decoration:none;margin-top:clamp(28px,4vw,48px);border-radius:14px;overflow:hidden}
+.watch img{width:100%}
+.watch span{display:flex;align-items:center;gap:14px;background:#21123a;padding:14px clamp(14px,2vw,24px);font-weight:700;line-height:1.25}
+.watch:hover span{background:#43279f}
+.watch svg{width:34px;height:34px;flex:none}
+@media(max-width:600px){.watch span{gap:10px;padding:10px 12px;font-size:15px}}
+.prog{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(36px,5vw,64px);align-items:start}
+ol{list-style:none;margin:0;padding:0}
+li{padding:22px 0;border-top:1px solid var(--line)}li:first-child{border-top:0;padding-top:0}
+li h3{font-size:clamp(20px,2.2vw,25px);font-stretch:112%}
+li.pause{padding:14px 0;font-weight:650}
+li .who{font-weight:650;color:var(--link);margin:2px 0 8px}
+li p{margin:0;color:var(--soft);font-size:16px}
+li .mv{color:var(--ink);margin-bottom:8px}
+.side{display:grid;gap:28px}.side img{width:100%;border-radius:10px}
+@media(max-width:760px){.prog{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}}
+@media(max-width:460px){.side{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="concert">
+  <div class="in">
+    <div class="two">
+      <h2>Our first concert</h2>
+      <div><p style="margin:0">On Sunday, September 6, 2026, at 2:00 pm, we played six works at St. Andrew's Presbyterian Church, 924 Douglas Street, Victoria. Admission was by donation.</p></div>
+    </div>
+    <a class="watch" href="https://www.youtube.com/watch?v=2pQzB2os1ag"><img src="img/concert.jpg" width="1900" height="1010" alt="The full orchestra playing on the curved wooden stage, seen from above"><span><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#ffb938"/><path d="M13 9.5v15l12-7.5z" fill="#21123a"/></svg>Watch the full concert, 1 hr 24 min</span></a>
+    <div class="prog">
+      <ol>
+        <li><h3>Overture</h3><p class="who">Louise Farrenc, 1804–1875</p><p>Farrenc taught piano at the Paris Conservatory for thirty years. She was its only female professor in the nineteenth century, and she wrote three symphonies and two overtures.</p></li>
+        <li><h3>Playful Pizzicato, from Simple Symphony, Op. 4</h3><p class="who">Benjamin Britten, 1913–1976</p><p>The strings put down their bows and pluck. Britten built the piece from tunes he had written for piano as a child.</p></li>
+        <li><h3>Ballade in D minor, Op. 288</h3><p class="who">Carl Reinecke, 1824–1910</p><p class="mv">Matt Cowlrick, flute</p><p>Reinecke's last work with flute, inward and nostalgic, in the spirit of Mendelssohn and Schumann. He knew them both.</p></li>
+        <li class="pause">Short intermission</li>
+        <li><h3>Tres danzas españolas</h3><p class="who">Enrique Granados, 1867–1916, orchestrated by Joan Lamote de Grignon</p><p class="mv">Oriental, Andaluza, Rondalla Aragonesa</p><p>Three of the twelve Spanish dances Granados wrote for piano: one melancholy, one fiery, one that spins faster as it goes.</p></li>
+        <li><h3>Petite Suite</h3><p class="who">Claude Debussy, 1862–1918, orchestrated by Henri Büsser</p><p class="mv">En bateau, Cortège, Menuet</p><p>A gently rocking boat, a bright procession and an old court dance, first written for two pianists at one keyboard.</p></li>
+        <li><h3>Overture to Der Zigeunerbaron</h3><p class="who">Johann Strauss II, 1825–1899</p><p>Marches, waltzes and a good deal of drama from an operetta that opened in Vienna in 1885.</p></li>
+      </ol>
+      <div class="side">
+        <figure><img src="img/soloist.jpg" width="670" height="1035" alt="Flute soloist standing in front of the orchestra"><figcaption>Matt Cowlrick, soloist in Reinecke's Ballade.</figcaption></figure>
+        <figure><img src="img/poster.jpg" width="800" height="1236" alt="Marigold concert poster for the UVic Summer Orchestra, Sunday, September 6, 2026, 2:00 pm"><figcaption>The 2026 concert poster.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.peach{background:var(--peach)}
+.lead{display:block}
+.cond{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:24px clamp(28px,6vw,96px);align-items:end;padding-top:clamp(40px,6vw,80px)}
+.cond .face{width:100%;max-width:400px;border-radius:999px 999px 0 0;overflow:hidden;justify-self:center}
+.cond .face img{width:100%}
+.cond h2{margin-bottom:22px}
+.cond .bio{align-self:center;padding-bottom:clamp(40px,6vw,80px)}
+.thanks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:clamp(28px,4vw,44px)}
+.thanks p{color:var(--soft);margin:8px 0 0;font-size:16px}
+@media(max-width:760px){.thanks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cond{grid-template-columns:minmax(0,1fr)}.cond .face{order:2;max-width:300px}.cond .bio{padding-bottom:12px}}
+</style>
+<section id="conductor">
+  <picture class="lead"><source media="(max-width:600px)" srcset="img/conductor-phone.jpg"><img src="img/conductor.jpg" width="2200" height="886" alt="Gabriel Ferreras conducting the orchestra, baton raised, seen from behind"></picture>
+  <div class="peach"><div class="in cond">
+    <div class="face"><img src="img/headshot.jpg" width="1046" height="1460" alt="Portrait of Gabriel Ferreras, smiling, outdoors in a garden"></div>
+    <div class="bio">
+    <h2>Gabriel Ferreras, conductor</h2>
+    <p>Gabriel founded the UVic Summer Orchestra in 2026 with the help of fellow students, while working toward a Master of Music in orchestral conducting at UVic.</p>
+    <p>Gabriel was the founding artistic director of Mixtape Singers, and now directs the community choir Metchosin Free Range Singers, conducts the Sooke Philharmonic Chorus and serves as music coordinator at Pearson College.</p>
+  </div>
+  </div></div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>With thanks</h2>
+    <div class="thanks">
+      <div><h3>St. Andrew's Presbyterian Church</h3><p>For rehearsal space all summer, and for presenting our concert through its Music Outreach Program. <a href="https://www.standrewsvictoria.ca">standrewsvictoria.ca</a></p></div>
+      <div><h3>Greater Victoria Youth Orchestra</h3><p>For its support and encouragement, and for the players who joined us.</p></div>
+      <div><h3>UVic School of Music</h3><p>The school where the students behind this orchestra study, and where we held our first rehearsals.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mail{font-size:clamp(20px,3.6vw,38px);font-weight:800;font-stretch:112%;line-height:1.2;overflow-wrap:anywhere;color:var(--dark)}
+#contact .two>div{display:grid;gap:20px;justify-items:start}
+#contact p{margin:0}
+footer{background:var(--dark);color:#e2d8ff;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;padding-block:26px}
+footer a{color:#ffc04d}
+</style>
+<section class="sun band" id="contact">
+  <div class="in two">
+    <h2>Want to play, or hear about what's next?</h2>
+    <div>
+      <p>Our 2026 season has finished and no new dates are set yet. To hear about any new season, write to Gabriel with your name and instrument.</p>
+      <a class="mail" href="mailto:gabrielferreras@gmail.com?subject=UVic%20Summer%20Orchestra">gabrielferreras@gmail.com</a>
+      <button class="btn" id="copy" type="button">Copy email address</button>
+    </div>
+  </div>
+</section>
+<footer><div class="in"><span>UVic Summer Orchestra, Victoria, British Columbia</span><span>An initiative created by UVic music students</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+  const b=document.getElementById('copy');
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText('gabrielferreras@gmail.com');b.textContent='Copied'}
+    catch{const r=document.createRange();r.selectNodeContents(document.querySelector('.mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy it'}
+    setTimeout(()=>b.textContent='Copy email address',2500);
+  });
+}
+</script>
+</body>
+</html>
